@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>aryan. — Aryan Pandey | Design Engineer &amp; Systems Architect</title>
+    <meta
+      name="description"
+      content="Aryan Pandey — Design Engineer & Systems Architect crafting tactile, zero-bloat web interfaces and local-first software from Dehradun, India."
+    />
+    <meta property="og:title" content="aryan. — Aryan Pandey | Design Engineer &amp; Systems Architect" />
+    <meta
+      property="og:description"
+      content="Aryan Pandey — Design Engineer & Systems Architect crafting tactile, zero-bloat web interfaces and local-first software from Dehradun, India."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+      }
+      if (window.location.hash) {
+        try {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        } catch (_e) {}
+      }
+      window.scrollTo(0, 0);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,0..100,0..1,700..900;1,9..144,0..100,0..1,700..900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Ryze-inspired Asset-Aware Preloader -->
+    <div id="preloader" class="preloader" aria-live="polite" aria-label="Loading portfolio">
+      <div class="preloader-halo" aria-hidden="true"></div>
+      <div class="preloader-ring preloader-ring-outer" aria-hidden="true"></div>
+      <div class="preloader-ring preloader-ring-inner" aria-hidden="true"></div>
+
+      <div class="preloader-content">
+        <div class="preloader-brand">
+          aryan<span class="brand-dot preloader-dot">.</span>
+        </div>
+
+        <div class="preloader-tagline-wrap">
+          <p id="preloader-status" class="preloader-tagline">loading zero-bloat aura...</p>
+        </div>
+
+        <div class="preloader-bar-wrap">
+          <div class="preloader-bar-track">
+            <div id="preloader-bar-fill" class="preloader-bar-fill" style="width: 8%"></div>
+          </div>
+          <div class="preloader-meta">
+            <span>LOCK IN • DEHRADUN</span>
+            <span id="preloader-pct" class="preloader-pct">8%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Reading Progress Hairline -->
+    <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+    <!-- Ambient Scroll-Driven Parallax Glows & Editorial Gutter Motifs -->
+    <div id="ambient-layer" class="ambient-layer" aria-hidden="true">
+      <div id="ambient-top-glow" class="ambient-orb ambient-orb-butter"></div>
+      <div id="ambient-mid-glow" class="ambient-orb ambient-orb-sage"></div>
+      <div id="ambient-left-star" class="ambient-motif ambient-star">✦</div>
+      <div id="ambient-right-chip" class="ambient-motif ambient-chip">
+        <span class="ambient-chip-dot"></span>
+        60FPS LOCK
+      </div>
+      <div id="ambient-right-dot" class="ambient-motif ambient-dot"></div>
+    </div>
+
+    <!-- Floating Navigation Bar (Zero ⌘K, Zero Menu Button — Auto-Adapts to Every Screen) -->
+    <header id="site-header" class="site-header">
+      <nav class="floating-nav" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-brand" data-scroll-target="hero" data-sound="tick">
+          aryan<span class="brand-dot">.</span>
+        </a>
+
+        <div class="nav-links" role="navigation" aria-label="Section Jump Links">
+          <a href="#work" class="nav-pill" data-scroll-target="work" data-section-link="work" data-sound="tick">
+            <span class="nav-num">01 / </span>WORK
+          </a>
+          <a href="#proof" class="nav-pill" data-scroll-target="proof" data-section-link="proof" data-sound="tick">
+            <span class="nav-num">02 / </span>PROOF
+          </a>
+          <a href="#story" class="nav-pill" data-scroll-target="story" data-section-link="story" data-sound="tick">
+            <span class="nav-num">03 / </span>STORY
+          </a>
+          <a href="#ping" class="nav-pill" data-scroll-target="ping" data-section-link="ping" data-sound="tick">
+            <span class="nav-num">04 / </span>PING
+          </a>
+        </div>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="mono-pill sound-trigger"
+            id="sound-toggle-btn"
+            aria-pressed="true"
+            data-toggle-sound
+          >
+            <span class="sound-prefix">SOUND:</span> <span data-sound-label>ON</span>
+          </button>
+
+          <div class="status-pill" aria-label="Live Location and Time">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="tabular-nums" data-ist-clock>DEHRADUN, IN • --:-- IST • LOCKED IN</span>
+          </div>
+
+          <button
+            type="button"
+            class="btn-dark nav-cta"
+            data-open-ping
+            data-sound="tick"
+          >
+            LET'S BUILD →
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Thumb-Friendly Floating Mobile Bottom Dock (Auto-Shows on <= 760px, Zero Menu Button!) -->
+    <nav class="mobile-bottom-dock" aria-label="Mobile Section Navigation">
+      <a href="#work" class="dock-pill" data-scroll-target="work" data-section-link="work" data-sound="tick">WORK</a>
+      <a href="#proof" class="dock-pill" data-scroll-target="proof" data-section-link="proof" data-sound="tick">PROOF</a>
+      <a href="#story" class="dock-pill" data-scroll-target="story" data-section-link="story" data-sound="tick">STORY</a>
+      <a href="#ping" class="dock-pill" data-scroll-target="ping" data-section-link="ping" data-sound="tick">PING</a>
+    </nav>
+
+    <main class="main-content">
+      <!-- HERO SECTION -->
+      <section id="hero" class="hero-section">
+        <!-- SVG Filter: Bold pure-white outer perimeter from merged solid alpha -->
+        <svg width="0" height="0" class="svg-defs-hidden" aria-hidden="true" focusable="false">
+          <defs>
+            <filter
+              id="hero-clean-stroke"
+              x="-10%"
+              y="-10%"
+              width="120%"
+              height="120%"
+              color-interpolation-filters="sRGB"
+            >
+              <feMorphology in="SourceAlpha" operator="dilate" radius="2.8" result="EXPANDED" />
+              <feComposite in="EXPANDED" in2="SourceAlpha" operator="out" result="RAW_RING" />
+              <feComponentTransfer in="RAW_RING" result="CRISP_RING">
+                <feFuncA type="linear" slope="2.5" intercept="-0.15" />
+              </feComponentTransfer>
+              <feFlood flood-color="#FFFFFF" flood-opacity="1" result="STROKE_COLOR" />
+              <feComposite in="STROKE_COLOR" in2="CRISP_RING" operator="in" result="PURE_WHITE_RING" />
+              <feDropShadow
+                in="PURE_WHITE_RING"
+                dx="0"
+                dy="1"
+                stdDeviation="1.35"
+                flood-color="#0F1713"
+                flood-opacity="0.52"
+              />
+            </filter>
+          </defs>
+        </svg>
+
+        <div class="container-editorial hero-container">
+          <div class="hero-eyebrow-row hero-enter hero-enter-1">
+            <span class="eyebrow-tag">00 / DESIGN ENGINEER &amp; SYSTEMS ARCHITECT</span>
+            <span class="eyebrow-tag eyebrow-yellow">VANILLA CRAFT • ZERO BLOAT ⚡</span>
+          </div>
+
+          <div class="hero-canvas">
+            <!-- Interactive Personal Mantra / Quote Thought Bubble -->
+            <div id="hero-bubble-parallax" class="hero-bubble-pos">
+              <div class="hero-float-bubble">
+                <button
+                  type="button"
+                  id="hero-bubble-btn"
+                  class="hero-quote-bubble hero-enter hero-enter-4"
+                  aria-label="Toggle developer mantra thought bubble"
+                  data-bubble-mode="poem"
+                >
+                  <span aria-hidden="true" class="bubble-dot bubble-dot-lg"></span>
+                  <span aria-hidden="true" class="bubble-dot bubble-dot-sm"></span>
+
+                  <div id="bubble-content-poem" class="bubble-panel">
+                    <div class="bubble-top-row">
+                      <span class="bubble-kicker">DAILY MANTRA 🪞</span>
+                      <span class="bubble-tap-hint">TAP ↻</span>
+                    </div>
+                    <p class="bubble-poem-lead">Mirror, mirror on the wall,</p>
+                    <p class="bubble-poem-line">
+                      I will <span class="bubble-underline">stand up</span> every time I fall.
+                    </p>
+                    <p class="bubble-poem-muted">Whether I run, walk or crawl—</p>
+                    <p class="bubble-poem-line">
+                      I will set my goals <span class="bubble-italic-bold">higher,</span>
+                    </p>
+                    <div class="bubble-punch-row">
+                      <span class="bubble-highlight-pill">And achieve them all.</span>
+                      <span class="bubble-emoji" aria-hidden="true">😎</span>
+                    </div>
+                  </div>
+
+                  <div id="bubble-content-code" class="bubble-panel" hidden>
+                    <div class="bubble-top-row bubble-top-row-code">
+                      <span class="bubble-kicker">“TALK IS</span>
+                      <span class="bubble-tap-hint">TAP ↻</span>
+                    </div>
+                    <span class="bubble-code-big">CHEAP.</span>
+                    <span class="bubble-code-sub">SHOW ME THE</span>
+                    <span class="bubble-code-end">
+                      <span class="bubble-highlight-pill bubble-highlight-code">CODE.”</span>
+                      <span class="bubble-emoji-lg" aria-hidden="true">😎</span>
+                    </span>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Layered Typography + Portrait + Exact Cutout White Outline -->
+            <div class="hero-stage">
+              <!-- Layer 1: Solid ARYAN PANDEY -->
+              <div id="hero-name-parallax" class="hero-layer-back">
+                <h1 class="hero-display hero-display-back hero-enter hero-enter-2" aria-label="Aryan Pandey">
+                  <span class="hero-word-mask"><span class="hero-word-line hero-word-1">ARYAN</span></span>
+                  <span class="hero-word-mask"><span class="hero-word-line hero-word-2">PANDEY</span></span>
+                </h1>
+              </div>
+
+              <!-- Layer 2: Cutout Portrait (aryan.png) -->
+              <div id="hero-portrait-parallax" class="hero-portrait-wrap">
+                <div class="hero-portrait-inner hero-enter hero-enter-3">
+                  <img
+                    id="hero-portrait"
+                    src="aryan.png"
+                    alt="Aryan Pandey portrait"
+                    class="hero-portrait"
+                    width="847"
+                    height="1023"
+                    decoding="async"
+                  />
+                  <div
+                    id="portrait-fallback"
+                    class="portrait-fallback"
+                    aria-label="Aryan Pandey portrait fallback"
+                    hidden
+                  >
+                    <span class="portrait-fallback-initials">AP</span>
+                    <span class="portrait-fallback-loc">DEHRADUN, IN</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Layer 3: White Outline Masked to the Exact Pixel Silhouette of aryan.png -->
+              <div id="hero-mask-layer" class="hero-mask-layer" aria-hidden="true">
+                <div id="hero-outline-parallax" class="hero-outline-wrap">
+                  <div class="hero-display hero-display-front hero-enter hero-enter-2">
+                    <span class="hero-word-mask hero-outline-line-top"><span class="hero-word-line hero-word-1">ARYAN</span></span>
+                    <span class="hero-word-mask hero-outline-line-bottom"><span class="hero-word-line hero-word-2">PANDEY</span></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Left Tactile Sticker -->
+              <div id="hero-sticker-parallax" class="hero-sticker-pos">
+                <div class="hero-float-sticker">
+                  <span aria-hidden="true" class="hero-sticker-pill hero-enter hero-enter-4">
+                    ✦ SHIP FAST
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio Card & CTAs -->
+          <div id="hero-bio-parallax">
+            <div class="hero-bio-row hero-enter hero-enter-5">
+              <div class="tactile-card tactile-lift hero-bio-card">
+                <p class="hero-bio-text">
+                  ngl, most websites feel kinda soulless—so I craft <em>tactile</em> interfaces, breathing rituals, and zero-bloat web apps from Dehradun that actually hit different.
+                </p>
+                <div class="hero-chips">
+                  <span class="stat-chip">2+ YRS CRAFTING</span>
+                  <span class="stat-chip">100/100 LIGHTHOUSE</span>
+                  <span class="stat-chip">IST (UTC+5:30)</span>
+                </div>
+              </div>
+
+              <div class="hero-cta-group">
+                <a href="#work" class="btn-butter" data-scroll-target="work" data-sound="tick">EXPLORE WORK ↓</a>
+                <button type="button" class="btn-paper" data-open-ping data-sound="tick">
+                  QUICK PING →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KINETIC GEN Z MARQUEE DIVIDER -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item"><span>ZERO BLOAT ⚡</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>BUILT ON AN ANDROID TABLET</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>DEHRADUN, IN</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>60FPS ONLY</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>NO FRAMEWORK TAX</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>TALK IS CHEAP, SHOW ME THE CODE 😎</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>LOCKED IN</span><span class="marquee-star">✦</span></span>
+          <!-- Duplicate track for seamless loop -->
+          <span class="marquee-item"><span>ZERO BLOAT ⚡</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>BUILT ON AN ANDROID TABLET</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>DEHRADUN, IN</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>60FPS ONLY</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>NO FRAMEWORK TAX</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>TALK IS CHEAP, SHOW ME THE CODE 😎</span><span class="marquee-star">✦</span></span>
+          <span class="marquee-item"><span>LOCKED IN</span><span class="marquee-star">✦</span></span>
+        </div>
+      </div>
+
+      <!-- SECTION 01: SELECTED WORK (thaw. ONLY) -->
+      <section id="work" class="section-block">
+        <div class="container-editorial">
+          <div data-parallax="-12">
+            <div class="section-header reveal">
+              <div class="section-header-left">
+                <span class="eyebrow-tag">01 / SELECTED WORK</span>
+                <h2 class="section-title">Shipped <em>Artifacts</em></h2>
+              </div>
+              <p class="section-subtitle">
+                Flagship build with strict performance budgets, crisp type, and lowkey obsessive tactile feedback.
+              </p>
+            </div>
+          </div>
+
+          <div data-parallax="-16">
+            <article class="tactile-card flagship-card reveal">
+              <div class="flagship-info">
+                <div class="badge-row">
+                  <span class="status-badge-green">● FLAGSHIP RELEASE • 2026</span>
+                  <span class="mono-tag">CSC WINTER SPARKATHON '26</span>
+                </div>
+
+                <h3 class="flagship-title">
+                  thaw<span class="brand-dot">.</span>
+                </h3>
+                <p class="flagship-subtitle">Tactile Emotional Keepsake &amp; Breathing Ritual</p>
+                <p class="flagship-desc">
+                  A zero-dependency web experience designed to help you slow down, breathe, and reflect—featuring a 5.5s rhythmic frost breathing orb, a 6-second hold-to-bloom Winter-to-Sunset transition, synthesized Web Audio chimes, custom PNG keepsake export, and a situation-aware AI companion.
+                </p>
+
+                <div class="flagship-metrics">
+                  <div class="metric-box reveal" style="--reveal-delay: 0ms">
+                    <span class="metric-val tabular-nums">5.5s</span>
+                    <span class="metric-label">BREATHING RHYTHM</span>
+                  </div>
+                  <div class="metric-box reveal" style="--reveal-delay: 60ms">
+                    <span class="metric-val tabular-nums">6.0s</span>
+                    <span class="metric-label">HOLD-TO-BLOOM</span>
+                  </div>
+                  <div class="metric-box reveal" style="--reveal-delay: 120ms">
+                    <span class="metric-val tabular-nums">0 DEPS</span>
+                    <span class="metric-label">PURE VANILLA</span>
+                  </div>
+                </div>
+
+                <div class="stack-pills">
+                  <span class="mono-tag">VANILLA ES6+</span>
+                  <span class="mono-tag">WEB AUDIO API</span>
+                  <span class="mono-tag">CLOUDFLARE WORKERS</span>
+                  <span class="mono-tag">CSS MOTION</span>
+                </div>
+
+                <div class="flagship-actions">
+                  <a
+                    href="https://github.com/AR-Studios5/Thaw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-paper"
+                    data-sound="tick"
+                  >
+                    VIEW SOURCE ON GITHUB ↗
+                  </a>
+                </div>
+              </div>
+
+              <!-- Interactive thaw. Preview Widget -->
+              <div class="flagship-preview" id="thaw-preview">
+                <div class="preview-chrome">
+                  <div class="preview-dots" aria-hidden="true">
+                    <span class="pdot pdot-butter"></span>
+                    <span class="pdot pdot-emerald"></span>
+                    <span class="pdot pdot-muted"></span>
+                  </div>
+                  <span class="mono-tag preview-url-tag">THAW • WINTER-TO-SUNSET</span>
+                  <span class="preview-live-badge">LIVE PREVIEW</span>
+                </div>
+
+                <div id="thaw-preview-stage" class="preview-stage">
+                  <div aria-hidden="true" class="preview-orb-breathe"></div>
+                  <div aria-hidden="true" class="preview-ring preview-ring-lg"></div>
+                  <div aria-hidden="true" class="preview-ring preview-ring-sm"></div>
+
+                  <div class="preview-tabs" role="tablist" aria-label="thaw. Interactive Ritual Modes">
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="true"
+                      class="thaw-tab is-active"
+                      data-thaw-mode="frost"
+                    >
+                      WINTER FROST
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="false"
+                      class="thaw-tab"
+                      data-thaw-mode="hearth"
+                    >
+                      6S HEARTH HOLD
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="false"
+                      class="thaw-tab"
+                      data-thaw-mode="bloom"
+                    >
+                      SUNSET BLOOM
+                    </button>
+                  </div>
+
+                  <div class="preview-readout">
+                    <div id="thaw-readout-inner" class="preview-readout-inner">
+                      <div id="thaw-headline" class="preview-headline tabular-nums">Inhale • 5.5s</div>
+                      <div id="thaw-caption" class="preview-caption">
+                        Calm frost-glass breathing rhythm &amp; synthesized chimes.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="thaw-bars" class="preview-bars" aria-hidden="true">
+                    <span class="preview-bar" style="height: 42%; --bar-i: 0"></span>
+                    <span class="preview-bar" style="height: 68%; --bar-i: 1"></span>
+                    <span class="preview-bar" style="height: 86%; --bar-i: 2"></span>
+                    <span class="preview-bar" style="height: 94%; --bar-i: 3"></span>
+                    <span class="preview-bar" style="height: 80%; --bar-i: 4"></span>
+                    <span class="preview-bar" style="height: 62%; --bar-i: 5"></span>
+                    <span class="preview-bar" style="height: 46%; --bar-i: 6"></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: ENGINEERING PROOF -->
+      <section id="proof" class="section-block">
+        <div class="container-editorial">
+          <div data-parallax="-12">
+            <div class="section-header reveal">
+              <div class="section-header-left">
+                <span class="eyebrow-tag">02 / ENGINEERING PROOF</span>
+                <h2 class="section-title">Craft Under <em>Load</em></h2>
+              </div>
+              <p class="section-subtitle">
+                Receipts over buzzwords. Measured latency, deterministic state, and clean architecture—zero framework tax.
+              </p>
+            </div>
+          </div>
+
+          <div data-parallax="-16">
+            <div class="dark-proof-panel reveal">
+              <div class="amber-glow" aria-hidden="true"></div>
+              <div aria-hidden="true" class="proof-ring proof-ring-lg"></div>
+              <div aria-hidden="true" class="proof-ring proof-ring-sm"></div>
+
+              <div class="proof-kpis">
+                <div class="proof-kpi-card reveal" style="--reveal-delay: 0ms">
+                  <span class="proof-kpi-val tabular-nums">0<span class="text-butter">KB</span></span>
+                  <span class="proof-kpi-label">FRAMEWORK TAX</span>
+                </div>
+                <div class="proof-kpi-card reveal" style="--reveal-delay: 60ms">
+                  <span class="proof-kpi-val tabular-nums">60<span class="text-butter"> FPS</span></span>
+                  <span class="proof-kpi-label">GPU MOTION</span>
+                </div>
+                <div class="proof-kpi-card reveal" style="--reveal-delay: 120ms">
+                  <span class="proof-kpi-val tabular-nums">3<span class="text-butter"> FILES</span></span>
+                  <span class="proof-kpi-label">VANILLA STACK</span>
+                </div>
+                <div class="proof-kpi-card reveal" style="--reveal-delay: 180ms">
+                  <span class="proof-kpi-val tabular-nums">2026</span>
+                  <span class="proof-kpi-label">SPARKATHON SHIP</span>
+                </div>
+              </div>
+
+              <div class="proof-code-shell">
+                <div class="proof-code-bar" role="tablist" aria-label="Engineering Proof Modules">
+                  <div class="proof-tab-group">
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="true"
+                      class="proof-tab is-active"
+                      data-proof-tab="dom"
+                    >
+                      01. ZERO-RUNTIME DOM
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="false"
+                      class="proof-tab"
+                      data-proof-tab="audio"
+                    >
+                      02. AUDIO SYNTH ENGINE
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected="false"
+                      class="proof-tab"
+                      data-proof-tab="a11y"
+                    >
+                      03. LAYOUT &amp; A11Y
+                    </button>
+                  </div>
+
+                  <button type="button" id="proof-copy-btn" class="proof-copy-btn">
+                    COPY CODE
+                  </button>
+                </div>
+
+                <div class="proof-code-body">
+                  <pre id="proof-code-pre" class="proof-code-pre"><code id="proof-code-text"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <div data-parallax="-8" class="pillar-parallax-wrap">
+              <div class="tactile-card tactile-lift pillar-card reveal" style="--reveal-delay: 0ms">
+                <span class="mono-tag">PILLAR 01</span>
+                <h3 class="pillar-title">Local-First Speed ⚡</h3>
+                <p class="pillar-desc">
+                  Instant optimistic UI, zero awkward loading spinners for local clicks, and strict sub-frame paint budgets.
+                </p>
+              </div>
+            </div>
+
+            <div data-parallax="-14" class="pillar-parallax-wrap">
+              <div class="tactile-card tactile-lift pillar-card reveal" style="--reveal-delay: 70ms">
+                <span class="mono-tag">PILLAR 02</span>
+                <h3 class="pillar-title">Tactile Micro-Feedback</h3>
+                <p class="pillar-desc">
+                  Web Audio API synth ticks, crisp 1.5px ink borders, and buttons that lowkey feel too good to press.
+                </p>
+              </div>
+            </div>
+
+            <div data-parallax="-20" class="pillar-parallax-wrap">
+              <div class="tactile-card tactile-lift pillar-card reveal" style="--reveal-delay: 140ms">
+                <span class="mono-tag">PILLAR 03</span>
+                <h3 class="pillar-title">Pixel-Obsessed Precision</h3>
+                <p class="pillar-desc">
+                  Fluid clamp() typography and grids engineered for phones, tablets, and ultrawides—zero broken layouts.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03: ORIGIN STORY -->
+      <section id="story" class="section-block">
+        <div class="container-editorial">
+          <div data-parallax="-12">
+            <div class="section-header reveal">
+              <div class="section-header-left">
+                <span class="eyebrow-tag">03 / ORIGIN STORY</span>
+                <h2 class="section-title">From <em>Dehradun</em> to Production</h2>
+              </div>
+              <p class="section-subtitle section-subtitle-wide">
+                Three chapters of curiosity, constraint-driven learning, and shipping tactile web software.
+              </p>
+            </div>
+          </div>
+
+          <div id="story-timeline" class="timeline">
+            <div class="timeline-track-bg" aria-hidden="true"></div>
+            <div id="timeline-track-fill" class="timeline-track-fill" aria-hidden="true"></div>
+
+            <!-- Chapter 1 -->
+            <div class="timeline-row">
+              <div class="timeline-marker tabular-nums reveal reveal-pop" style="--reveal-delay: 0ms">AGE 11</div>
+              <div data-parallax="-10">
+                <div class="tactile-card tactile-lift timeline-card reveal reveal-x" style="--reveal-delay: 0ms">
+                  <div class="badge-row">
+                    <span class="mono-tag">CHAPTER 01 • VISUAL CURIOSITY</span>
+                  </div>
+                  <h3 class="timeline-card-title">Visual Sandboxes &amp; Layout Instinct</h3>
+                  <p class="timeline-card-desc">
+                    Started experimenting with drag-and-drop website builders purely out of curiosity—discovering how spacing, typography, and visual hierarchy make a screen feel alive before writing a single line of code.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chapter 2 -->
+            <div class="timeline-row">
+              <div class="timeline-marker timeline-marker-yellow tabular-nums reveal reveal-pop" style="--reveal-delay: 50ms">
+                AGE 12
+              </div>
+              <div data-parallax="-10">
+                <div class="tactile-card tactile-lift timeline-card reveal reveal-x" style="--reveal-delay: 60ms">
+                  <div class="badge-row">
+                    <span class="mono-tag">CHAPTER 02 • THE TRANSITION</span>
+                  </div>
+                  <h3 class="timeline-card-title">AI-Augmented Engineering</h3>
+                  <p class="timeline-card-desc">
+                    Moved past templates into real code. Paired product direction with Gemini and Acode on an Android tablet to master HTML, CSS, JavaScript, and Cloudflare Workers from a touchscreen.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chapter 3 -->
+            <div class="timeline-row">
+              <div class="timeline-marker timeline-marker-green tabular-nums reveal reveal-pop" style="--reveal-delay: 100ms">
+                AGE 13
+              </div>
+              <div data-parallax="-10">
+                <div class="tactile-card tactile-lift timeline-card reveal reveal-x" style="--reveal-delay: 120ms">
+                  <div class="badge-row">
+                    <span class="mono-tag">CHAPTER 03 • NOW</span>
+                    <span class="status-badge-green">● CRAFTING</span>
+                  </div>
+                  <h3 class="timeline-card-title">
+                    Shipping <em>thaw.</em> &amp; Tactile Web Software
+                  </h3>
+                  <p class="timeline-card-desc">
+                    Designing, architecting, and shipping complete, zero-dependency web applications from Dehradun—obsessing over hardware-accelerated motion, Web Audio synthesis, and clean craft.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04: DIRECT PING -->
+      <section id="ping" class="section-block">
+        <div class="container-editorial">
+          <div data-parallax="-14">
+            <div class="tactile-card ping-banner reveal">
+              <div class="ping-top-row">
+                <span class="eyebrow-tag">04 / DIRECT PING</span>
+                <span class="status-badge-green">● OPEN FOR SELECT BUILDS</span>
+              </div>
+
+              <h2 class="ping-headline">
+                Cooking something ambitious?
+                <br />
+                Let’s build it <em>properly.</em>
+              </h2>
+              <p class="ping-copy">
+                ngl, if you care about craft as much as shipping fast, we’ll get along great 👋 Open for design engineering, interactive web apps, and end-to-end systems—direct reply within 24h.
+              </p>
+
+              <div class="ping-actions">
+                <button type="button" class="btn-butter" data-open-ping data-sound="tick">
+                  OPEN QUICK PING →
+                </button>
+                <button type="button" class="btn-paper" id="copy-email-btn">
+                  <span id="copy-email-label">COPY EMAIL: wagervisuals@gmail.com</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container-editorial footer-grid reveal">
+        <div class="footer-col">
+          <a href="#hero" class="nav-brand" data-scroll-target="hero" data-sound="tick">
+            aryan<span class="brand-dot">.</span>
+          </a>
+          <p class="footer-bio">
+            Design Engineer &amp; Systems Architect crafting warm, tactile, zero-bloat software.
+          </p>
+          <span class="mono-tag">30.3165° N, 78.0322° E • DEHRADUN, IN</span>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">INDEX</h3>
+          <ul class="footer-list">
+            <li><a href="#work" class="footer-link" data-scroll-target="work" data-sound="tick">01 / Selected Work</a></li>
+            <li><a href="#proof" class="footer-link" data-scroll-target="proof" data-sound="tick">02 / Engineering Proof</a></li>
+            <li><a href="#story" class="footer-link" data-scroll-target="story" data-sound="tick">03 / Origin Story</a></li>
+            <li><a href="#ping" class="footer-link" data-scroll-target="ping" data-sound="tick">04 / Direct Ping</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">CHANNELS</h3>
+          <ul class="footer-list">
+            <li>
+              <a
+                href="https://github.com/AR-Studios5"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+                data-sound="tick"
+              >
+                GitHub ↗
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://x.com/aryan_the_dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+                data-sound="tick"
+              >
+                X / @aryan_the_dev ↗
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://discord.com/users/1497209458751832075"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+                data-sound="tick"
+              >
+                Discord ↗
+              </a>
+            </li>
+            <li>
+              <a href="mailto:wagervisuals@gmail.com" class="footer-link" data-sound="tick">
+                wagervisuals@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">COLOPHON</h3>
+          <ul class="footer-list">
+            <li class="footer-colophon-item">Fraunces • Inter • IBM Plex Mono</li>
+            <li class="footer-colophon-item">Shipped Zero-Bloat • 60fps</li>
+            <li class="footer-colophon-item">Warm Editorial Paper (#F6F3EC)</li>
+            <li class="footer-colophon-item">© 2026 Aryan Pandey</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- QUICK PING MODAL (Bottom Sheet on Mobile, Tactile Card on Tablet/Desktop) -->
+    <div
+      id="ping-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="ping-modal-title"
+      hidden
+    >
+      <div class="tactile-card modal-card modal-card-ping">
+        <div class="modal-header">
+          <div>
+            <span class="eyebrow-tag">QUICK PING</span>
+            <h2 id="ping-modal-title" class="modal-title">
+              Start a <em>Conversation</em>
+            </h2>
+          </div>
+          <button
+            type="button"
+            class="mono-pill"
+            aria-label="Close Quick Ping Modal"
+            data-close-modal
+            data-sound="tick"
+          >
+            CLOSE ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">PROJECT SCOPE</label>
+            <div class="scope-row" id="ping-scope-row">
+              <button type="button" class="scope-pill is-selected" data-scope="WEB APP / MVP">
+                WEB APP / MVP
+              </button>
+              <button type="button" class="scope-pill" data-scope="UI / DESIGN ENG">
+                UI / DESIGN ENG
+              </button>
+              <button type="button" class="scope-pill" data-scope="COLLAB">
+                COLLAB
+              </button>
+              <button type="button" class="scope-pill" data-scope="HELLO">
+                HELLO
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ping-message" class="form-label">YOUR MESSAGE</label>
+            <textarea
+              id="ping-message"
+              name="message"
+              rows="3"
+              placeholder="Hey Aryan, let's build something cool..."
+              class="form-input"
+            ></textarea>
+          </div>
+
+          <div class="modal-send-stack">
+            <div class="modal-status-row">
+              <span id="ping-status-label" class="mono-tag">DIRECT TO DEHRADUN, IN</span>
+              <span class="modal-hint">DISCORD COPIES DRAFT TO CLIPBOARD</span>
+            </div>
+
+            <div class="modal-links-stack">
+              <a
+                id="ping-discord-link"
+                href="https://discord.com/users/1497209458751832075"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-butter btn-full"
+              >
+                SEND VIA DISCORD ↗
+              </a>
+
+              <a
+                id="ping-x-link"
+                href="https://x.com/aryan_the_dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-paper btn-full"
+              >
+                MESSAGE ON X (@aryan_the_dev) ↗
+              </a>
+
+              <a
+                id="ping-email-link"
+                href="mailto:wagervisuals@gmail.com"
+                class="btn-dark btn-full"
+              >
+                SEND EMAIL (wagervisuals@gmail.com) →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
