@@ -32,7 +32,7 @@
   });
 
   const PORTRAIT_SRC = 'aryan.png';
-  const CONTACT_EMAIL = 'wagervisuals@gmail.com';
+  const CONTACT_EMAIL = 'wagervisualsff@gmail.com';
 
   const PRELOADER_LINES = [
     'loading zero-bloat aura...',
